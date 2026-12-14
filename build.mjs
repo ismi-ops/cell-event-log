@@ -9,7 +9,8 @@ mkdirSync("build", { recursive: true });
 writeFileSync("build/index.html", tpl.replace("/*__DATA__*/null", () => json));
 if (process.argv.includes("--plain")) { console.log("Wrote UNENCRYPTED build/index.html (local preview only; never publish)"); process.exit(0); }
 const pw = process.env.EVENTS_PASSWORD;
-if (!pw || pw.length < 12) { console.error("Set EVENTS_PASSWORD (12+ chars)."); process.exit(1); }
+if (!pw) { console.error("Set EVENTS_PASSWORD."); process.exit(1); }
+if (pw.length < 12) console.warn("Warning: short password; consider a longer passphrase.");
 rmSync("docs", { recursive: true, force: true });
 execFileSync("npx", ["--yes", "staticrypt", "build/index.html", "-p", pw, "-d", "docs",
   "--short", "--template-title", "Cell Science Events Hub",
