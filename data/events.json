@@ -512,7 +512,7 @@
         {
           "name": "Edouard Hannezo",
           "affiliation": "Institute of Science and Technology Austria",
-          "url": "",
+          "url": "https://hannezo.pages.ist.ac.at/",
           "role": "Co-organizer",
           "title": "",
           "abstract": ""
@@ -520,7 +520,7 @@
         {
           "name": "James Sharpe",
           "affiliation": "EMBL Barcelona",
-          "url": "",
+          "url": "https://www.embl.org/people/person/james-sharpe",
           "role": "Co-organizer, Co-chair",
           "title": "",
           "abstract": ""
@@ -528,7 +528,7 @@
         {
           "name": "Prisca Liberali",
           "affiliation": "Friedrich Miescher Institute for Biomedical Research",
-          "url": "",
+          "url": "https://www.liberalilab.org/",
           "role": "Co-organizer, Co-chair",
           "title": "",
           "abstract": ""
@@ -536,7 +536,7 @@
         {
           "name": "Yanlan Mao",
           "affiliation": "University College London",
-          "url": "",
+          "url": "https://www.ucl.ac.uk/lifesciences-faculty/divisions/laboratory-molecular-cell-biology/research/research-groups/mao-lab",
           "role": "Co-chair, Speaker",
           "title": "How to build robust architecture: buffering mechanical noise during development and homeostasis",
           "abstract": ""
@@ -544,7 +544,7 @@
         {
           "name": "Sara Wickström",
           "affiliation": "MPI Molecular Biomedicine",
-          "url": "",
+          "url": "https://www.mpg.de/17463007/molecular-biomedicine-wickstroem",
           "role": "Co-chair, Speaker",
           "title": "Mechanical regulation of cell states",
           "abstract": ""
@@ -552,7 +552,7 @@
         {
           "name": "Nicoletta Petridou",
           "affiliation": "European Molecular Biology Laboratory",
-          "url": "",
+          "url": "https://embl.org/groups/petridou/?p=26",
           "role": "Co-chair, Speaker",
           "title": "Timing, noise and collectives: how cell cycles shape the early embryo",
           "abstract": ""
@@ -560,7 +560,7 @@
         {
           "name": "Rashmi Priya",
           "affiliation": "The Francis Crick Institute",
-          "url": "",
+          "url": "https://www.crick.ac.uk/research/find-a-researcher/rashmi-priya",
           "role": "Co-chair, Speaker",
           "title": "Morphogenesis mystery: How to build a beating heart",
           "abstract": ""
@@ -568,7 +568,7 @@
         {
           "name": "James Briscoe",
           "affiliation": "The Francis Crick Institute",
-          "url": "",
+          "url": "https://www.crick.ac.uk/research/labs/james-briscoe",
           "role": "Speaker",
           "title": "The dynamics of neural tube development",
           "abstract": ""
@@ -592,7 +592,7 @@
         {
           "name": "Eran Agmon",
           "affiliation": "University of Connecticut Health",
-          "url": "",
+          "url": "https://eagmon.github.io/eran/",
           "role": "Short talk",
           "title": "Compositional systems biology with vivarium",
           "abstract": ""
@@ -608,7 +608,7 @@
         {
           "name": "Allon Klein",
           "affiliation": "Harvard University",
-          "url": "",
+          "url": "https://www.klein.hms.harvard.edu/",
           "role": "Speaker",
           "title": "The problem(s) with cellular representation learning",
           "abstract": ""
@@ -616,7 +616,7 @@
         {
           "name": "Jun Allard",
           "affiliation": "University of California, Irvine",
-          "url": "",
+          "url": "https://ps.uci.edu/node/568",
           "role": "Speaker",
           "title": "Hypothesis-tuned model flexibility to decipher and design cell signaling pathways",
           "abstract": ""
@@ -624,7 +624,7 @@
         {
           "name": "Mukund Thattai",
           "affiliation": "National Centre for Biological Sciences",
-          "url": "",
+          "url": "https://www.ncbs.res.in/faculty/thattai-research",
           "role": "Speaker",
           "title": "Affordance theory and the evolution of eukaryotic intracellular compartments",
           "abstract": ""
@@ -632,7 +632,7 @@
         {
           "name": "Dana Pe’er",
           "affiliation": "Sloan Kettering Institute, MSKCC",
-          "url": "",
+          "url": "https://www.mskcc.org/research/ski/labs/dana-pe-er",
           "role": "Speaker",
           "title": "Musings on plasticity",
           "abstract": ""
@@ -640,7 +640,7 @@
         {
           "name": "Bianca Dumitrascu",
           "affiliation": "Columbia University",
-          "url": "",
+          "url": "https://systemsbiology.columbia.edu/faculty/bianca-m-dumitrascu",
           "role": "Short talk",
           "title": "Limits of mechanistic neural networks for inverse morphogenesis",
           "abstract": ""
@@ -656,7 +656,7 @@
         {
           "name": "Ewa Paluch",
           "affiliation": "University of Cambridge",
-          "url": "",
+          "url": "https://physbiol.cam.ac.uk/directory/people-search/lab-group/paluch",
           "role": "Speaker",
           "title": "Morphogenesis across scales: from cell shape to tissue organization",
           "abstract": ""
@@ -664,7 +664,7 @@
         {
           "name": "Alex Schier",
           "affiliation": "Universität Basel",
-          "url": "",
+          "url": "https://schierlab.biozentrum.unibas.ch/",
           "role": "Speaker",
           "title": "Global views of development",
           "abstract": ""
@@ -672,7 +672,7 @@
         {
           "name": "Karen Alim",
           "affiliation": "Technical University of Munich",
-          "url": "",
+          "url": "https://www.bpm.ph.tum.de/people/alim-karen/",
           "role": "Speaker",
           "title": "Learning matters!",
           "abstract": ""
@@ -696,7 +696,7 @@
         {
           "name": "Tony Tsai",
           "affiliation": "Washington University",
-          "url": "",
+          "url": "https://sites.wustl.edu/tsailab/",
           "role": "Short talk",
           "title": "Neural progenitors exploit a transient positional information optimum for precise patterning during morphogenesis",
           "abstract": ""
@@ -704,7 +704,7 @@
         {
           "name": "Takashi Hiiragi",
           "affiliation": "Hubrecht Institute",
-          "url": "",
+          "url": "https://ashbi.kyoto-u.ac.jp/lab-sites/hiiragi/en/",
           "role": "Speaker",
           "title": "Embryo size control",
           "abstract": ""
@@ -720,7 +720,7 @@
         {
           "name": "Matthias Lutolf",
           "affiliation": "Roche Institute of Human Biology and EPFL",
-          "url": "",
+          "url": "https://www.epfl.ch/labs/lutolf-lab",
           "role": "Speaker",
           "title": "Engineering organoids",
           "abstract": ""
@@ -728,7 +728,7 @@
         {
           "name": "Sebastian Streichan",
           "affiliation": "University of California, Santa Barbara",
-          "url": "",
+          "url": "https://streichanlab.physics.ucsb.edu/",
           "role": "Speaker",
           "title": "Physics of living systems: From embryos to structured active matter",
           "abstract": ""
@@ -736,7 +736,7 @@
         {
           "name": "Giovanni D’Angelo",
           "affiliation": "EPFL Switzerland",
-          "url": "",
+          "url": "https://epfl.ch/labs/dangelo-lab",
           "role": "Speaker",
           "title": "The lipid architecture of the mammalian brain",
           "abstract": ""
@@ -744,7 +744,7 @@
         {
           "name": "Michael Elowitz",
           "affiliation": "California Institute of Technology",
-          "url": "",
+          "url": "https://www.aphms.caltech.edu/people/melowitz",
           "role": "Speaker",
           "title": "Engineering protein circuits for cancer therapy",
           "abstract": ""
@@ -752,7 +752,7 @@
         {
           "name": "Miki Ebisuya",
           "affiliation": "Physics of Life TU Dresden",
-          "url": "",
+          "url": "https://physics-of-life.tu-dresden.de/team/pol-groups/ebisuya/people",
           "role": "Speaker",
           "title": "Cross-species comparison and manipulation of organoid tissue mechanics",
           "abstract": ""
@@ -760,7 +760,7 @@
         {
           "name": "Adrian Jacobo",
           "affiliation": "Biohub",
-          "url": "",
+          "url": "https://biohub.org/jacobo/",
           "role": "Short talk",
           "title": "",
           "abstract": ""
@@ -768,7 +768,7 @@
         {
           "name": "Wenhui Tang",
           "affiliation": "Harvard Medical School",
-          "url": "",
+          "url": "https://tang-wenhui.github.io/",
           "role": "Short talk",
           "title": "",
           "abstract": ""
@@ -776,7 +776,7 @@
         {
           "name": "Christina Theodoris",
           "affiliation": "Gladstone Institutes; University of California, San Francisco",
-          "url": "",
+          "url": "https://theodorislab.gladstone.org/research",
           "role": "Speaker",
           "title": "Temporal AI models for programming cell state trajectories",
           "abstract": ""
@@ -784,7 +784,7 @@
         {
           "name": "L. Mahadevan",
           "affiliation": "Harvard University",
-          "url": "",
+          "url": "https://softmath.seas.harvard.edu/",
           "role": "Speaker",
           "title": "Some physical aspects of morphogenesis",
           "abstract": ""
@@ -792,7 +792,7 @@
         {
           "name": "Jesse Veenvliet",
           "affiliation": "MPI Molecular Cell Biology and Genetics",
-          "url": "",
+          "url": "https://www.mpi-cbg.de/research-groups/current-groups/jesse-veenvliet/group-leader",
           "role": "Speaker",
           "title": "",
           "abstract": ""
@@ -800,7 +800,7 @@
         {
           "name": "Arthur Lander",
           "affiliation": "University of California, Irvine",
-          "url": "",
+          "url": "https://lander-office.bio.uci.edu",
           "role": "Speaker",
           "title": "How do biological systems counter “exponential” threats?",
           "abstract": ""
@@ -808,7 +808,7 @@
         {
           "name": "Kevin Cheung",
           "affiliation": "Fred Hutchinson Cancer Center",
-          "url": "",
+          "url": "https://www.fredhutch.org/en/faculty-lab-directory/cheung-kevin.html",
           "role": "Short talk",
           "title": "Deconstruction and reassembly of cancer robustness",
           "abstract": ""
@@ -832,7 +832,7 @@
       "end": "2026-04-24",
       "location": "Allen Institute, Seattle",
       "color": "#8047DE",
-      "summary": "Two-day workshop on designing synthetic multicellular systems: 30-minute talks (including Q&A) with unstructured discussion built in, a group brainstorm and sponsored happy hour at SLU BRU on day one, and a wrap-up session on day two. Welcome from Michael Elowitz and Ru Gunawardane. Affiliations were not listed on the agenda.",
+      "summary": "Two-day workshop on designing synthetic multicellular systems: 30-minute talks (including Q&A) with unstructured discussion built in, a group brainstorm and sponsored happy hour at SLU BRU on day one, and a wrap-up session on day two. Welcome from Michael Elowitz and Ru Gunawardane. Affiliations were not listed on the agenda; those shown were added from public sources and may be out of date.",
       "stats": {
         "attendees": null,
         "speakers": 25
@@ -1144,8 +1144,8 @@
       "participants": [
         {
           "name": "Michael Elowitz",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "California Institute of Technology",
+          "url": "https://www.aphms.caltech.edu/people/melowitz",
           "role": "Welcome, Speaker",
           "title": "Synthetic circuits for cell states",
           "abstract": ""
@@ -1176,24 +1176,24 @@
         },
         {
           "name": "Leonardo Morsut",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of Southern California",
+          "url": "https://morsutlab.usc.edu/",
           "role": "Speaker",
           "title": "",
           "abstract": ""
         },
         {
           "name": "Pulin Li",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "MIT; Whitehead Institute",
+          "url": "https://biology.mit.edu/profile/pulin-li",
           "role": "Speaker",
           "title": "Programming multicellular form by molecular and cellular reconstitution",
           "abstract": ""
         },
         {
           "name": "Ron Weiss",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "Massachusetts Institute of Technology",
+          "url": "https://weiss-lab.mit.edu/",
           "role": "Speaker",
           "title": "Synthetic biology, programmable organoids, and neuromorphic computing",
           "abstract": ""
@@ -1208,16 +1208,16 @@
         },
         {
           "name": "Silvia Santos",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "The Francis Crick Institute",
+          "url": "https://www.crick.ac.uk/research/labs/silvia-santos",
           "role": "Speaker",
           "title": "The supporting cast: Building human extra-embryonic tissues with stem cells",
           "abstract": ""
         },
         {
           "name": "Miki Ebisuya",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "Physics of Life TU Dresden",
+          "url": "https://physics-of-life.tu-dresden.de/team/pol-groups/ebisuya/people",
           "role": "Speaker",
           "title": "Cross-Species Comparison and Engineering of Stem Cell Models for Multicellular Synthetic Biology",
           "abstract": ""
@@ -1232,48 +1232,48 @@
         },
         {
           "name": "Wendell Lim",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of California, San Francisco",
+          "url": "https://limlab.ucsf.edu/",
           "role": "Speaker",
           "title": "What are the fundamental building blocks for programming multi-cellular self-organization?",
           "abstract": ""
         },
         {
           "name": "Jen Davis",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of Washington",
+          "url": "https://faculty.washington.edu/jendavis",
           "role": "Speaker",
           "title": "Imaging Synthetic Biology Solutions for Mechanical Tuning of the Tissue Environment",
           "abstract": ""
         },
         {
           "name": "Keisuke Ishihara",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of Pittsburgh",
+          "url": "https://synbio.pitt.edu/research/ishihara-lab",
           "role": "Speaker",
           "title": "How Do Tissues Acquire Form and Function? A Synthetic Approach",
           "abstract": ""
         },
         {
           "name": "Alex Dunn",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "Stanford University",
+          "url": "https://dunngroup.stanford.edu/",
           "role": "Speaker",
           "title": "Progress in defining cellular routines that construct multicellular tissues",
           "abstract": ""
         },
         {
           "name": "Sud Pinglay",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "Allen Institute; University of Washington",
+          "url": "https://alleninstitute.org/seattle-hub-for-synthetic-biology/pinglay-lab",
           "role": "Speaker",
           "title": "Towards de novo genome design",
           "abstract": ""
         },
         {
           "name": "James Sharpe",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "EMBL Barcelona",
+          "url": "https://www.embl.org/people/person/james-sharpe",
           "role": "Speaker",
           "title": "Computer modelling to understand, integrate scales, and get on the same page",
           "abstract": ""
@@ -1288,64 +1288,64 @@
         },
         {
           "name": "Zev Gartner",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of California, San Francisco",
+          "url": "https://gartnerlab.ucsf.edu/",
           "role": "Speaker",
           "title": "Building tissues to understand how tissues build themselves",
           "abstract": ""
         },
         {
           "name": "James Briscoe",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "The Francis Crick Institute",
+          "url": "https://www.crick.ac.uk/research/labs/james-briscoe",
           "role": "Speaker",
           "title": "Programming Tissues: Rules Before Parts",
           "abstract": ""
         },
         {
           "name": "Jared Toettcher",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "Princeton University",
+          "url": "https://toettcherlab.scholar.princeton.edu/",
           "role": "Speaker",
           "title": "Light-guided development: optogenetics and biosensors to probe and control tissue-scale patterning",
           "abstract": ""
         },
         {
           "name": "Jesse Gray",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "Allen Institute",
+          "url": "https://alleninstitute.org/person/jesse-gray",
           "role": "Speaker",
           "title": "The Biological Recorder Mouse: Lessons Learned, Especially With Respect to Silencing",
           "abstract": ""
         },
         {
           "name": "Nobu Hamazaki",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of Washington; Allen Institute",
+          "url": "https://alleninstitute.org/seattle-hub-for-synthetic-biology/hamazaki-lab",
           "role": "Speaker",
           "title": "Modular embryonic development in vitro",
           "abstract": ""
         },
         {
           "name": "Satoshi Toda",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "Osaka University",
+          "url": "https://sites.google.com/view/satoshitodalab/recruitment-english",
           "role": "Speaker",
           "title": "Programming multicellular patterns with synthetic cell-cell communication",
           "abstract": ""
         },
         {
           "name": "Alex Schier",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "Universität Basel",
+          "url": "https://schierlab.biozentrum.unibas.ch/",
           "role": "Speaker",
           "title": "Global views of development",
           "abstract": ""
         },
         {
           "name": "Julie Theriot",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of Washington",
+          "url": "https://www.biology.washington.edu/people/julie-theriot",
           "role": "Speaker",
           "title": "Using electric fields to shape cell and tissue behavior",
           "abstract": ""
@@ -1393,7 +1393,7 @@
       "end": "2026-09-25",
       "location": "Allen Institute, Seattle",
       "color": "#FF6C00",
-      "summary": "Three-day symposium for early-career researchers in stem cell and developmental biology. Four scientific sessions (Data Analysis Across Scales; Model Systems and the Organism; States, Fates, and Traits; Spatial Awareness), three poster sessions, industry and career workshops (social media, BioLamina, STEMCELL Technologies, funding), a live podcast recording, a strategic working session and the Science in Seattle networking event. Affiliations were not listed on the agenda.",
+      "summary": "Three-day symposium for early-career researchers in stem cell and developmental biology. Four scientific sessions (Data Analysis Across Scales; Model Systems and the Organism; States, Fates, and Traits; Spatial Awareness), three poster sessions, industry and career workshops (social media, BioLamina, STEMCELL Technologies, funding), a live podcast recording, a strategic working session and the Science in Seattle networking event. Affiliations were not listed on the agenda; those shown were added from public sources and may be out of date.",
       "stats": {
         "attendees": null,
         "speakers": 24
@@ -1815,16 +1815,16 @@
         },
         {
           "name": "Christina Theodoris",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "Gladstone Institutes; University of California, San Francisco",
+          "url": "https://theodorislab.gladstone.org/research",
           "role": "Speaker",
           "title": "Foundational AI Models for Network Biology",
           "abstract": ""
         },
         {
           "name": "Bruno Vellutini",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "Universidade Federal de Minas Gerais",
+          "url": "https://brunovellutini.com/",
           "role": "Speaker",
           "title": "How Do Novel Morphogenetic Processes Evolve?",
           "abstract": ""
@@ -1847,32 +1847,32 @@
         },
         {
           "name": "Sadao Ota",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of Tokyo",
+          "url": "https://www.rcast.u-tokyo.ac.jp/en/research/ota_lab.html",
           "role": "Speaker",
           "title": "Cells in Capsules: Making Stem Cell Models Simple, Scalable, and Programmable",
           "abstract": ""
         },
         {
           "name": "Leslie Sepaniac",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of Wisconsin–Madison",
+          "url": "https://bement.cellimaging.wisc.edu/staff/sepaniac-leslie/",
           "role": "Speaker",
           "title": "Cdc42 Waves Impact Spindle Positioning in a Vertebrate Model",
           "abstract": ""
         },
         {
           "name": "Alejandro Aguilera Castrejon",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "HHMI Janelia Research Campus",
+          "url": "https://www.janelia.org/lab/aguilera-castrejon-lab",
           "role": "Speaker",
           "title": "Reconstituting Mouse Embryogenesis Ex Utero Reveals Maternally Independent Metabolic Programs",
           "abstract": ""
         },
         {
           "name": "Marta Shahbazi",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "MRC Laboratory of Molecular Biology",
+          "url": "https://www2.mrc-lmb.cam.ac.uk/groups/shahbazi/people/",
           "role": "Speaker",
           "title": "Aneuploidy and Its Impact on Human Development",
           "abstract": ""
@@ -1887,32 +1887,32 @@
         },
         {
           "name": "Dong-Yuan Chen",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "California Institute of Technology",
+          "url": "https://zernickagoetzlab.caltech.edu/lab-members/dong-yuan-chen",
           "role": "Short talk",
           "title": "A Stage-Resolved Roadmap of Peri-Implantation Development Reveals Dual Origins of the Placental Progenitor",
           "abstract": ""
         },
         {
           "name": "Edwin Rosado-Olivieri",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "New York University",
+          "url": "https://engineering.nyu.edu/faculty/edwin-rosado-olivieri",
           "role": "Short talk",
           "title": "Geometry-Guided Supracellular Self-Organization Shapes Human Trachea-Esophageal Organ Identity",
           "abstract": ""
         },
         {
           "name": "Akane Kawaguchi",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "National Institute of Genetics, Japan",
+          "url": "https://www.soken.ac.jp/en/faculty-directory/detail/genetics-kawaguchiakane.html",
           "role": "Speaker",
           "title": "Epigenetic Codes Regulates Limb Regeneration Processes in Axolotl",
           "abstract": ""
         },
         {
           "name": "Yangfei Xiang",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "ShanghaiTech University",
+          "url": "https://slst.shanghaitech.edu.cn/xyf_en/main.htm",
           "role": "Speaker",
           "title": "Modeling Human Neural Development and Disease Using Organoids",
           "abstract": ""
@@ -1927,23 +1927,23 @@
         },
         {
           "name": "Crystal Rogers",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of California, Davis",
+          "url": "https://profiles.ucdavis.edu/crystal.rogers",
           "role": "Speaker",
           "title": "Beyond the Transcriptome: Microtubule Reprogramming Drives Neural Crest EMT",
           "abstract": ""
         },
         {
           "name": "Nika Shakiba",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of British Columbia",
+          "url": "https://shakiba.bme.ubc.ca/",
           "role": "Speaker",
           "title": "Stem Cell Competition: The Good, the Bad and the Ugly",
           "abstract": ""
         },
         {
           "name": "Bianka Seres",
-          "affiliation": "",
+          "affiliation": "Conception Biosciences",
           "url": "",
           "role": "Speaker",
           "title": "Progress Toward Human In Vitro Gametogenesis",
@@ -1951,8 +1951,8 @@
         },
         {
           "name": "Gianluca Amadei",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of Padua",
+          "url": "https://amadeiglab.github.io",
           "role": "Speaker",
           "title": "Modelling Development and Developmental Perturbations with Mouse Embryo-like Structures",
           "abstract": ""
@@ -1967,8 +1967,8 @@
         },
         {
           "name": "Ian Swinburne",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of California, Berkeley",
+          "url": "https://mcb.berkeley.edu/faculty/cdb/swinburnei",
           "role": "Short talk",
           "title": "Paracrine and Endocrine Regulation of Ear Pressure Homeostasis by Spatially Restricted Failure",
           "abstract": ""
@@ -1991,16 +1991,16 @@
         },
         {
           "name": "Can Aztekin",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "Max Planck Friedrich Miescher Laboratory",
+          "url": "https://www.fml.tuebingen.mpg.de/63796/aztekin-lab",
           "role": "Speaker",
           "title": "Signaling Centers of Appendage Regeneration: From Frogs to Mammals",
           "abstract": ""
         },
         {
           "name": "Claudia Vasquez",
-          "affiliation": "",
-          "url": "",
+          "affiliation": "University of Washington",
+          "url": "https://sites.uw.edu/vasquezlab",
           "role": "Speaker",
           "title": "Learning How Cells Multi-Task and Collaborate to Build an Organ",
           "abstract": ""
