@@ -1,0 +1,41 @@
+{
+  "siteTitle": "Cell Science Events Hub",
+  "events": [
+    {
+      "id": "lake-conference",
+      "name": "Lake Conference",
+      "start": null,
+      "end": null,
+      "location": "TBD",
+      "color": "#1f6f8b",
+      "summary": "TBD – purpose, format, organizers.",
+      "stats": { "attendees": null, "speakers": null },
+      "agenda": [
+        { "day": "Day 1", "items": [ { "time": "TBD", "title": "Placeholder session", "speaker": "" } ] }
+      ],
+      "participants": [
+        { "name": "Placeholder Person", "affiliation": "Institution", "url": "", "role": "Speaker",
+          "title": "", "abstract": "" }
+      ],
+      "documents": [
+        { "title": "Placeholder planning doc", "kind": "Planning",
+          "embedUrl": "", "editUrl": "" }
+      ],
+      "lessons": []
+    },
+    {
+      "id": "synthetic-multicellularity",
+      "name": "Synthetic Multicellularity Workshop",
+      "start": null, "end": null, "location": "TBD", "color": "#7a4fa3",
+      "summary": "TBD", "stats": { "attendees": null, "speakers": null },
+      "agenda": [], "participants": [], "documents": [], "lessons": []
+    },
+    {
+      "id": "early-career-symposium",
+      "name": "Stem Cell & Developmental Biology Early Career Symposium",
+      "start": null, "end": null, "location": "TBD", "color": "#c2562f",
+      "summary": "TBD", "stats": { "attendees": null, "speakers": null },
+      "agenda": [], "participants": [], "documents": [], "lessons": []
+    }
+  ]
+}
