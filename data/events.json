@@ -4,38 +4,2010 @@
     {
       "id": "lake-conference",
       "name": "Lake Conference",
-      "start": null,
-      "end": null,
-      "location": "TBD",
+      "start": "2026-04-20",
+      "end": "2026-04-22",
+      "location": "Allen Institute, Seattle",
       "color": "#1f6f8b",
-      "summary": "TBD – purpose, format, organizers.",
-      "stats": { "attendees": null, "speakers": null },
+      "summary": "Three-day conference on cell and tissue organization, organized in four themed sessions: Cell Representations, Self-Organization, Engineering and Robustness. Co-organizers: Edouard Hannezo (ISTA), James Sharpe (EMBL Barcelona), Prisca Liberali (FMI) and Ru Gunawardane (Allen Institute). Included two poster sessions and an Argosy dinner cruise on Lake Washington.",
+      "stats": {
+        "attendees": null,
+        "speakers": 36
+      },
       "agenda": [
-        { "day": "Day 1", "items": [ { "time": "TBD", "title": "Placeholder session", "speaker": "" } ] }
+        {
+          "day": "Monday, April 20",
+          "items": [
+            {
+              "time": "8:00 – 9:00 AM",
+              "title": "Registration and breakfast",
+              "speaker": "",
+              "loc": "Lobby & Atrium",
+              "type": "meal"
+            },
+            {
+              "time": "8:00 – 9:00 AM",
+              "title": "Speaker testing",
+              "speaker": "",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "time": "9:00 – 9:15 AM",
+              "title": "Welcome remarks & co-organizer introduction",
+              "speaker": "Ru Gunawardane & Rui Costa, Allen Institute",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "type": "session",
+              "title": "Session 1 · Cell Representations",
+              "speaker": "Co-chairs: Prisca Liberali, Yanlan Mao"
+            },
+            {
+              "time": "9:15 – 9:40 AM",
+              "title": "The dynamics of neural tube development",
+              "speaker": "James Briscoe, The Francis Crick Institute",
+              "loc": "Atrium",
+              "type": "talk"
+            },
+            {
+              "time": "9:40 – 10:05 AM",
+              "title": "Decoding high-dimensional immune information into a low-dimensional T cell activation manifold",
+              "speaker": "Paul François, Université de Montréal",
+              "loc": "Atrium",
+              "type": "talk"
+            },
+            {
+              "time": "10:05 – 10:30 AM",
+              "title": "Title TBD",
+              "speaker": "Alan Lowe, Chan Zuckerberg Biohub",
+              "loc": "Atrium",
+              "type": "talk"
+            },
+            {
+              "time": "10:30 – 11:00 AM",
+              "title": "Coffee and discussion",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "break"
+            },
+            {
+              "time": "11:00 – 11:10 AM",
+              "title": "Compositional systems biology with vivarium",
+              "speaker": "Eran Agmon, University of Connecticut Health",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:10 – 11:20 AM",
+              "title": "From masks to graphs: A framework for quantitative morphology without segmentation",
+              "speaker": "Aya Aqeel, University of Minnesota",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:20 – 11:45 AM",
+              "title": "The problem(s) with cellular representation learning",
+              "speaker": "Allon Klein, Harvard University",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:45 AM – 12:10 PM",
+              "title": "Hypothesis-tuned model flexibility to decipher and design cell signaling pathways",
+              "speaker": "Jun Allard, University of California, Irvine",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "12:10 – 1:45 PM",
+              "title": "Lunch and discussion",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "meal"
+            },
+            {
+              "time": "1:45 – 2:10 PM",
+              "title": "Affordance theory and the evolution of eukaryotic intracellular compartments",
+              "speaker": "Mukund Thattai, National Centre for Biological Sciences",
+              "loc": "Atrium",
+              "type": "talk"
+            },
+            {
+              "time": "2:10 – 2:35 PM",
+              "title": "Musings on plasticity",
+              "speaker": "Dana Pe’er, Sloan Kettering Institute, MSKCC",
+              "loc": "Atrium",
+              "type": "talk"
+            },
+            {
+              "time": "2:35 – 2:45 PM",
+              "title": "Limits of mechanistic neural networks for inverse morphogenesis",
+              "speaker": "Bianca Dumitrascu, Columbia University",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "2:45 – 2:55 PM",
+              "title": "Adherent hiPSC lumenoids: A robust 3D platform for bridging cellular dynamics, multicellular organization, and biophysical modeling",
+              "speaker": "Leigh Harris, Allen Institute",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "2:55 – 3:40 PM",
+              "title": "Snacks and discussion",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "break"
+            },
+            {
+              "time": "3:40 – 4:05 PM",
+              "title": "Morphogenesis across scales: from cell shape to tissue organization",
+              "speaker": "Ewa Paluch, University of Cambridge",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "type": "session",
+              "title": "Session 2 · Self-Organization",
+              "speaker": "Co-chairs: Ru Gunawardane, Sara Wickström"
+            },
+            {
+              "time": "4:05 – 4:30 PM",
+              "title": "Morphogenesis mystery: How to build a beating heart",
+              "speaker": "Rashmi Priya, The Francis Crick Institute",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "4:30 – 5:30 PM",
+              "title": "Poster Session 1 (posters #1–14)",
+              "speaker": "",
+              "loc": "Atrium, L2",
+              "type": "poster"
+            },
+            {
+              "time": "5:30 – 6:30 PM",
+              "title": "Dinner",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "meal"
+            }
+          ]
+        },
+        {
+          "day": "Tuesday, April 21",
+          "items": [
+            {
+              "time": "8:00 – 9:00 AM",
+              "title": "Breakfast",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "meal"
+            },
+            {
+              "time": "8:00 – 9:00 AM",
+              "title": "Speaker testing",
+              "speaker": "",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "time": "9:00 – 9:15 AM",
+              "title": "Opening remarks",
+              "speaker": "Co-organizers",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "type": "session",
+              "title": "Session 2 · Self-Organization",
+              "speaker": "Co-chairs: Ru Gunawardane, Sara Wickström"
+            },
+            {
+              "time": "9:15 – 9:40 AM",
+              "title": "Global views of development",
+              "speaker": "Alex Schier, Universität Basel",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "9:40 – 10:05 AM",
+              "title": "Learning matters!",
+              "speaker": "Karen Alim, Technical University of Munich",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "10:05 – 10:30 AM",
+              "title": "Tension-driven transitions in annual killifish development",
+              "speaker": "Miguel Concha, Universidad de Chile",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "10:30 – 11:00 AM",
+              "title": "Coffee and discussion",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "break"
+            },
+            {
+              "time": "11:00 – 11:10 AM",
+              "title": "Ordering from the edge: Chiral multicellular pattern formation directed by actin self-organization in cells",
+              "speaker": "Wenzheng Shi, New York University",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:10 – 11:20 AM",
+              "title": "Neural progenitors exploit a transient positional information optimum for precise patterning during morphogenesis",
+              "speaker": "Tony Tsai, Washington University",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:20 – 11:45 AM",
+              "title": "Timing, noise and collectives: how cell cycles shape the early embryo",
+              "speaker": "Nicoletta Petridou, European Molecular Biology Laboratory",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:45 AM – 12:10 PM",
+              "title": "Embryo size control",
+              "speaker": "Takashi Hiiragi, Hubrecht Institute",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "12:10 – 1:45 PM",
+              "title": "Lunch and discussion",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "meal"
+            },
+            {
+              "time": "1:45 – 2:10 PM",
+              "title": "Organic self-organization: Tissue symmetry breaking through cross-scale coupling of cell and supracellular structures",
+              "speaker": "Amy Shyer, The Rockefeller University",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "type": "session",
+              "title": "Session 3 · Engineering",
+              "speaker": "Co-chairs: James Sharpe, Nicoletta Petridou"
+            },
+            {
+              "time": "2:10 – 2:35 PM",
+              "title": "Engineering organoids",
+              "speaker": "Matthias Lutolf, Roche Institute of Human Biology and EPFL",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "2:35 – 3:00 PM",
+              "title": "Physics of living systems: From embryos to structured active matter",
+              "speaker": "Sebastian Streichan, University of California, Santa Barbara",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "type": "session",
+              "title": "Argosy Cruise · Lake Washington",
+              "speaker": "Cruise / dinner"
+            },
+            {
+              "time": "3:00 – 3:30 PM",
+              "title": "Transit and load cruise boat",
+              "speaker": "",
+              "loc": "AGC Marina",
+              "type": "other"
+            },
+            {
+              "time": "3:30 – 6:30 PM",
+              "title": "Argosy Cruise",
+              "speaker": "",
+              "loc": "Lake Washington",
+              "type": "meal"
+            },
+            {
+              "time": "6:30 – 7:00 PM",
+              "title": "Return to Institute",
+              "speaker": "",
+              "loc": "Allen Institute",
+              "type": "other"
+            }
+          ]
+        },
+        {
+          "day": "Wednesday, April 22",
+          "items": [
+            {
+              "time": "8:00 – 9:00 AM",
+              "title": "Breakfast",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "meal"
+            },
+            {
+              "time": "8:00 – 9:00 AM",
+              "title": "Speaker testing",
+              "speaker": "",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "time": "9:00 – 9:15 AM",
+              "title": "Opening remarks",
+              "speaker": "Co-organizers",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "type": "session",
+              "title": "Session 3 · Engineering",
+              "speaker": "Co-chairs: James Sharpe, Nicoletta Petridou"
+            },
+            {
+              "time": "9:15 – 9:40 AM",
+              "title": "The lipid architecture of the mammalian brain",
+              "speaker": "Giovanni D’Angelo, EPFL Switzerland",
+              "loc": "Atrium",
+              "type": "talk"
+            },
+            {
+              "time": "9:40 – 10:05 AM",
+              "title": "Engineering protein circuits for cancer therapy",
+              "speaker": "Michael Elowitz, California Institute of Technology",
+              "loc": "Atrium",
+              "type": "talk"
+            },
+            {
+              "time": "10:05 – 10:30 AM",
+              "title": "Cross-species comparison and manipulation of organoid tissue mechanics",
+              "speaker": "Miki Ebisuya, Physics of Life TU Dresden",
+              "loc": "Atrium",
+              "type": "talk"
+            },
+            {
+              "time": "10:30 – 11:00 AM",
+              "title": "Coffee and discussion",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "break"
+            },
+            {
+              "time": "11:00 – 11:10 AM",
+              "title": "Title TBD",
+              "speaker": "Adrian Jacobo, Biohub",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:10 – 11:20 AM",
+              "title": "Title TBD",
+              "speaker": "Wenhui Tang, Harvard Medical School",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "type": "session",
+              "title": "Session 4 · Robustness",
+              "speaker": "Co-chairs: Edouard Hannezo, Rashmi Priya"
+            },
+            {
+              "time": "11:20 – 11:45 AM",
+              "title": "Temporal AI models for programming cell state trajectories",
+              "speaker": "Christina Theodoris, Gladstone Institutes; University of California, San Francisco",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:45 AM – 12:10 PM",
+              "title": "How to build robust architecture: buffering mechanical noise during development and homeostasis",
+              "speaker": "Yanlan Mao, University College London",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "12:10 – 1:30 PM",
+              "title": "Lunch and discussion",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "meal"
+            },
+            {
+              "time": "1:30 – 1:55 PM",
+              "title": "Some physical aspects of morphogenesis",
+              "speaker": "L. Mahadevan, Harvard University",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "1:55 – 2:20 PM",
+              "title": "Title TBD",
+              "speaker": "Jesse Veenvliet, MPI Molecular Cell Biology and Genetics",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "2:20 – 2:45 PM",
+              "title": "How do biological systems counter “exponential” threats?",
+              "speaker": "Arthur Lander, University of California, Irvine",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "2:45 – 3:30 PM",
+              "title": "Snacks and discussion",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "break"
+            },
+            {
+              "time": "3:30 – 3:40 PM",
+              "title": "Deconstruction and reassembly of cancer robustness",
+              "speaker": "Kevin Cheung, Fred Hutchinson Cancer Center",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "3:40 – 3:50 PM",
+              "title": "Title TBD",
+              "speaker": "Laura Capolupo, DBSSE-ETH",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "3:50 – 4:15 PM",
+              "title": "Mechanical regulation of cell states",
+              "speaker": "Sara Wickström, MPI Molecular Biomedicine",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "4:15 – 5:00 PM",
+              "title": "Discussion led by co-organizers",
+              "speaker": "",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "time": "5:00 – 6:00 PM",
+              "title": "Poster Session 2 (posters #15–29)",
+              "speaker": "",
+              "loc": "Atrium, L2",
+              "type": "poster"
+            },
+            {
+              "time": "6:00 – 7:00 PM",
+              "title": "Dinner",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "meal"
+            }
+          ]
+        }
       ],
       "participants": [
-        { "name": "Placeholder Person", "affiliation": "Institution", "url": "", "role": "Speaker",
-          "title": "", "abstract": "" }
+        {
+          "name": "Ru Gunawardane",
+          "affiliation": "Allen Institute",
+          "url": "",
+          "role": "Co-organizer, Co-chair",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Rui Costa",
+          "affiliation": "Allen Institute",
+          "url": "",
+          "role": "Welcome remarks",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Edouard Hannezo",
+          "affiliation": "Institute of Science and Technology Austria",
+          "url": "",
+          "role": "Co-organizer",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "James Sharpe",
+          "affiliation": "EMBL Barcelona",
+          "url": "",
+          "role": "Co-organizer, Co-chair",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Prisca Liberali",
+          "affiliation": "Friedrich Miescher Institute for Biomedical Research",
+          "url": "",
+          "role": "Co-organizer, Co-chair",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Yanlan Mao",
+          "affiliation": "University College London",
+          "url": "",
+          "role": "Co-chair, Speaker",
+          "title": "How to build robust architecture: buffering mechanical noise during development and homeostasis",
+          "abstract": ""
+        },
+        {
+          "name": "Sara Wickström",
+          "affiliation": "MPI Molecular Biomedicine",
+          "url": "",
+          "role": "Co-chair, Speaker",
+          "title": "Mechanical regulation of cell states",
+          "abstract": ""
+        },
+        {
+          "name": "Nicoletta Petridou",
+          "affiliation": "European Molecular Biology Laboratory",
+          "url": "",
+          "role": "Co-chair, Speaker",
+          "title": "Timing, noise and collectives: how cell cycles shape the early embryo",
+          "abstract": ""
+        },
+        {
+          "name": "Rashmi Priya",
+          "affiliation": "The Francis Crick Institute",
+          "url": "",
+          "role": "Co-chair, Speaker",
+          "title": "Morphogenesis mystery: How to build a beating heart",
+          "abstract": ""
+        },
+        {
+          "name": "James Briscoe",
+          "affiliation": "The Francis Crick Institute",
+          "url": "",
+          "role": "Speaker",
+          "title": "The dynamics of neural tube development",
+          "abstract": ""
+        },
+        {
+          "name": "Paul François",
+          "affiliation": "Université de Montréal",
+          "url": "",
+          "role": "Speaker",
+          "title": "Decoding high-dimensional immune information into a low-dimensional T cell activation manifold",
+          "abstract": ""
+        },
+        {
+          "name": "Alan Lowe",
+          "affiliation": "Chan Zuckerberg Biohub",
+          "url": "",
+          "role": "Speaker",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Eran Agmon",
+          "affiliation": "University of Connecticut Health",
+          "url": "",
+          "role": "Short talk",
+          "title": "Compositional systems biology with vivarium",
+          "abstract": ""
+        },
+        {
+          "name": "Aya Aqeel",
+          "affiliation": "University of Minnesota",
+          "url": "",
+          "role": "Short talk",
+          "title": "From masks to graphs: A framework for quantitative morphology without segmentation",
+          "abstract": ""
+        },
+        {
+          "name": "Allon Klein",
+          "affiliation": "Harvard University",
+          "url": "",
+          "role": "Speaker",
+          "title": "The problem(s) with cellular representation learning",
+          "abstract": ""
+        },
+        {
+          "name": "Jun Allard",
+          "affiliation": "University of California, Irvine",
+          "url": "",
+          "role": "Speaker",
+          "title": "Hypothesis-tuned model flexibility to decipher and design cell signaling pathways",
+          "abstract": ""
+        },
+        {
+          "name": "Mukund Thattai",
+          "affiliation": "National Centre for Biological Sciences",
+          "url": "",
+          "role": "Speaker",
+          "title": "Affordance theory and the evolution of eukaryotic intracellular compartments",
+          "abstract": ""
+        },
+        {
+          "name": "Dana Pe’er",
+          "affiliation": "Sloan Kettering Institute, MSKCC",
+          "url": "",
+          "role": "Speaker",
+          "title": "Musings on plasticity",
+          "abstract": ""
+        },
+        {
+          "name": "Bianca Dumitrascu",
+          "affiliation": "Columbia University",
+          "url": "",
+          "role": "Short talk",
+          "title": "Limits of mechanistic neural networks for inverse morphogenesis",
+          "abstract": ""
+        },
+        {
+          "name": "Leigh Harris",
+          "affiliation": "Allen Institute",
+          "url": "",
+          "role": "Short talk",
+          "title": "Adherent hiPSC lumenoids: A robust 3D platform for bridging cellular dynamics, multicellular organization, and biophysical modeling",
+          "abstract": ""
+        },
+        {
+          "name": "Ewa Paluch",
+          "affiliation": "University of Cambridge",
+          "url": "",
+          "role": "Speaker",
+          "title": "Morphogenesis across scales: from cell shape to tissue organization",
+          "abstract": ""
+        },
+        {
+          "name": "Alex Schier",
+          "affiliation": "Universität Basel",
+          "url": "",
+          "role": "Speaker",
+          "title": "Global views of development",
+          "abstract": ""
+        },
+        {
+          "name": "Karen Alim",
+          "affiliation": "Technical University of Munich",
+          "url": "",
+          "role": "Speaker",
+          "title": "Learning matters!",
+          "abstract": ""
+        },
+        {
+          "name": "Miguel Concha",
+          "affiliation": "Universidad de Chile",
+          "url": "",
+          "role": "Speaker",
+          "title": "Tension-driven transitions in annual killifish development",
+          "abstract": ""
+        },
+        {
+          "name": "Wenzheng Shi",
+          "affiliation": "New York University",
+          "url": "",
+          "role": "Short talk",
+          "title": "Ordering from the edge: Chiral multicellular pattern formation directed by actin self-organization in cells",
+          "abstract": ""
+        },
+        {
+          "name": "Tony Tsai",
+          "affiliation": "Washington University",
+          "url": "",
+          "role": "Short talk",
+          "title": "Neural progenitors exploit a transient positional information optimum for precise patterning during morphogenesis",
+          "abstract": ""
+        },
+        {
+          "name": "Takashi Hiiragi",
+          "affiliation": "Hubrecht Institute",
+          "url": "",
+          "role": "Speaker",
+          "title": "Embryo size control",
+          "abstract": ""
+        },
+        {
+          "name": "Amy Shyer",
+          "affiliation": "The Rockefeller University",
+          "url": "",
+          "role": "Speaker",
+          "title": "Organic self-organization: Tissue symmetry breaking through cross-scale coupling of cell and supracellular structures",
+          "abstract": ""
+        },
+        {
+          "name": "Matthias Lutolf",
+          "affiliation": "Roche Institute of Human Biology and EPFL",
+          "url": "",
+          "role": "Speaker",
+          "title": "Engineering organoids",
+          "abstract": ""
+        },
+        {
+          "name": "Sebastian Streichan",
+          "affiliation": "University of California, Santa Barbara",
+          "url": "",
+          "role": "Speaker",
+          "title": "Physics of living systems: From embryos to structured active matter",
+          "abstract": ""
+        },
+        {
+          "name": "Giovanni D’Angelo",
+          "affiliation": "EPFL Switzerland",
+          "url": "",
+          "role": "Speaker",
+          "title": "The lipid architecture of the mammalian brain",
+          "abstract": ""
+        },
+        {
+          "name": "Michael Elowitz",
+          "affiliation": "California Institute of Technology",
+          "url": "",
+          "role": "Speaker",
+          "title": "Engineering protein circuits for cancer therapy",
+          "abstract": ""
+        },
+        {
+          "name": "Miki Ebisuya",
+          "affiliation": "Physics of Life TU Dresden",
+          "url": "",
+          "role": "Speaker",
+          "title": "Cross-species comparison and manipulation of organoid tissue mechanics",
+          "abstract": ""
+        },
+        {
+          "name": "Adrian Jacobo",
+          "affiliation": "Biohub",
+          "url": "",
+          "role": "Short talk",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Wenhui Tang",
+          "affiliation": "Harvard Medical School",
+          "url": "",
+          "role": "Short talk",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Christina Theodoris",
+          "affiliation": "Gladstone Institutes; University of California, San Francisco",
+          "url": "",
+          "role": "Speaker",
+          "title": "Temporal AI models for programming cell state trajectories",
+          "abstract": ""
+        },
+        {
+          "name": "L. Mahadevan",
+          "affiliation": "Harvard University",
+          "url": "",
+          "role": "Speaker",
+          "title": "Some physical aspects of morphogenesis",
+          "abstract": ""
+        },
+        {
+          "name": "Jesse Veenvliet",
+          "affiliation": "MPI Molecular Cell Biology and Genetics",
+          "url": "",
+          "role": "Speaker",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Arthur Lander",
+          "affiliation": "University of California, Irvine",
+          "url": "",
+          "role": "Speaker",
+          "title": "How do biological systems counter “exponential” threats?",
+          "abstract": ""
+        },
+        {
+          "name": "Kevin Cheung",
+          "affiliation": "Fred Hutchinson Cancer Center",
+          "url": "",
+          "role": "Short talk",
+          "title": "Deconstruction and reassembly of cancer robustness",
+          "abstract": ""
+        },
+        {
+          "name": "Laura Capolupo",
+          "affiliation": "DBSSE-ETH",
+          "url": "",
+          "role": "Short talk",
+          "title": "",
+          "abstract": ""
+        }
       ],
-      "documents": [
-        { "title": "Placeholder planning doc", "kind": "Planning",
-          "embedUrl": "", "editUrl": "" }
-      ],
+      "documents": [],
       "lessons": []
     },
     {
       "id": "synthetic-multicellularity",
-      "name": "Synthetic Multicellularity Workshop",
-      "start": null, "end": null, "location": "TBD", "color": "#7a4fa3",
-      "summary": "TBD", "stats": { "attendees": null, "speakers": null },
-      "agenda": [], "participants": [], "documents": [], "lessons": []
+      "name": "Workshop on Synthetic Multicellular Systems Design",
+      "start": "2026-04-23",
+      "end": "2026-04-24",
+      "location": "Allen Institute, Seattle",
+      "color": "#7a4fa3",
+      "summary": "Two-day workshop on designing synthetic multicellular systems: 30-minute talks (including Q&A) with unstructured discussion built in, a group brainstorm and sponsored happy hour at SLU BRU on day one, and a wrap-up session on day two. Welcome from Michael Elowitz and Ru Gunawardane. Affiliations were not listed on the agenda.",
+      "stats": {
+        "attendees": null,
+        "speakers": 25
+      },
+      "agenda": [
+        {
+          "day": "Thursday, April 23",
+          "items": [
+            {
+              "time": "8:00 – 8:30 AM",
+              "title": "Breakfast (unstructured discussion)",
+              "speaker": "",
+              "loc": "Gathering Space",
+              "type": "meal"
+            },
+            {
+              "time": "8:30 – 8:45 AM",
+              "title": "Welcome",
+              "speaker": "Michael Elowitz & Ru Gunawardane",
+              "loc": "Gathering Space",
+              "type": "other"
+            },
+            {
+              "type": "session",
+              "title": "Talks",
+              "speaker": "Moderator: Caroline Hookway"
+            },
+            {
+              "time": "8:45 – 9:15 AM",
+              "title": "CellScapes: towards scalable synthetic multicellularity",
+              "speaker": "Chris Frick & Brock Roberts",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "9:15 – 9:45 AM",
+              "title": "Title TBD",
+              "speaker": "Leonardo Morsut",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "9:45 – 10:15 AM",
+              "title": "Programming multicellular form by molecular and cellular reconstitution",
+              "speaker": "Pulin Li",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "10:15 – 10:30 AM",
+              "title": "Break (coffee, unstructured discussion)",
+              "speaker": "",
+              "loc": "Gathering Space",
+              "type": "break"
+            },
+            {
+              "type": "session",
+              "title": "Talks",
+              "speaker": "Moderator: Duncan Chadly"
+            },
+            {
+              "time": "10:30 – 11:00 AM",
+              "title": "Synthetic biology, programmable organoids, and neuromorphic computing",
+              "speaker": "Ron Weiss",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "11:00 – 11:30 AM",
+              "title": "Parallel Biological - Imitating Biological Processes and Implementing Programmability alongside Endogenous Processes",
+              "speaker": "George Chao",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "11:30 AM – 12:00 PM",
+              "title": "The supporting cast: Building human extra-embryonic tissues with stem cells",
+              "speaker": "Silvia Santos",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "12:00 – 1:00 PM",
+              "title": "Lunch (unstructured discussion)",
+              "speaker": "",
+              "loc": "Gathering Space",
+              "type": "meal"
+            },
+            {
+              "type": "session",
+              "title": "Talks",
+              "speaker": "Moderator: Pop Kiratiwongwan"
+            },
+            {
+              "time": "1:00 – 1:30 PM",
+              "title": "Cross-Species Comparison and Engineering of Stem Cell Models for Multicellular Synthetic Biology",
+              "speaker": "Miki Ebisuya",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "1:30 – 2:00 PM",
+              "title": "Synthetic circuits for tunable control of lumen size",
+              "speaker": "Dhiraj Indana",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "2:00 – 2:30 PM",
+              "title": "What are the fundamental building blocks for programming multi-cellular self-organization?",
+              "speaker": "Wendell Lim",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "2:30 – 3:00 PM",
+              "title": "Break (coffee, unstructured discussion)",
+              "speaker": "",
+              "loc": "Gathering Space",
+              "type": "break"
+            },
+            {
+              "type": "session",
+              "title": "Talks",
+              "speaker": "Moderator: Gokhan Dalgin"
+            },
+            {
+              "time": "3:00 – 3:30 PM",
+              "title": "Imaging Synthetic Biology Solutions for Mechanical Tuning of the Tissue Environment",
+              "speaker": "Jen Davis",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "3:30 – 4:00 PM",
+              "title": "How Do Tissues Acquire Form and Function? A Synthetic Approach",
+              "speaker": "Keisuke Ishihara",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "4:00 PM",
+              "title": "Group photo before heading to SLU BRU",
+              "speaker": "",
+              "loc": "Gathering Space",
+              "type": "other"
+            },
+            {
+              "time": "4:00 – 6:00 PM",
+              "title": "Group brainstorm, discussion & sponsored happy hour",
+              "speaker": "",
+              "loc": "SLU BRU pub",
+              "type": "meal"
+            }
+          ]
+        },
+        {
+          "day": "Friday, April 24",
+          "items": [
+            {
+              "time": "8:00 – 8:30 AM",
+              "title": "Breakfast (unstructured discussion)",
+              "speaker": "",
+              "loc": "Gathering Space",
+              "type": "meal"
+            },
+            {
+              "type": "session",
+              "title": "Talks",
+              "speaker": "Moderator: Chris Frick"
+            },
+            {
+              "time": "8:30 – 9:00 AM",
+              "title": "Progress in defining cellular routines that construct multicellular tissues",
+              "speaker": "Alex Dunn",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "9:00 – 9:30 AM",
+              "title": "Towards de novo genome design",
+              "speaker": "Sud Pinglay",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "9:30 – 10:00 AM",
+              "title": "Synthetic circuits for cell states",
+              "speaker": "Michael Elowitz",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "10:00 – 10:30 AM",
+              "title": "Break (coffee, unstructured discussion)",
+              "speaker": "",
+              "loc": "Gathering Space",
+              "type": "break"
+            },
+            {
+              "type": "session",
+              "title": "Talks",
+              "speaker": "Moderator: Pop Kiratiwongwan"
+            },
+            {
+              "time": "10:30 – 11:00 AM",
+              "title": "Computer modelling to understand, integrate scales, and get on the same page",
+              "speaker": "James Sharpe",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "11:00 – 11:30 AM",
+              "title": "Engineering Across Scales: Integrating Modeling and Multimodal Data",
+              "speaker": "Silvia Barbiero",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "11:30 AM – 12:00 PM",
+              "title": "Building tissues to understand how tissues build themselves",
+              "speaker": "Zev Gartner",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "12:00 – 1:00 PM",
+              "title": "Lunch (unstructured discussion)",
+              "speaker": "",
+              "loc": "Gathering Space",
+              "type": "meal"
+            },
+            {
+              "type": "session",
+              "title": "Talks",
+              "speaker": "Moderator: Caroline Hookway"
+            },
+            {
+              "time": "1:00 – 1:30 PM",
+              "title": "Programming Tissues: Rules Before Parts",
+              "speaker": "James Briscoe",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "1:30 – 2:00 PM",
+              "title": "Light-guided development: optogenetics and biosensors to probe and control tissue-scale patterning",
+              "speaker": "Jared Toettcher",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "2:00 – 2:30 PM",
+              "title": "The Biological Recorder Mouse: Lessons Learned, Especially With Respect to Silencing",
+              "speaker": "Jesse Gray",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "2:30 – 3:00 PM",
+              "title": "Modular embryonic development in vitro",
+              "speaker": "Nobu Hamazaki",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "3:00 – 3:30 PM",
+              "title": "Break (coffee, unstructured discussion)",
+              "speaker": "",
+              "loc": "Gathering Space",
+              "type": "break"
+            },
+            {
+              "type": "session",
+              "title": "Talks",
+              "speaker": "Moderator: Brock Roberts"
+            },
+            {
+              "time": "3:30 – 4:00 PM",
+              "title": "Programming multicellular patterns with synthetic cell-cell communication",
+              "speaker": "Satoshi Toda",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "4:00 – 4:30 PM",
+              "title": "Global views of development",
+              "speaker": "Alex Schier",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "4:30 – 5:00 PM",
+              "title": "Using electric fields to shape cell and tissue behavior",
+              "speaker": "Julie Theriot",
+              "loc": "Gathering Space",
+              "type": "talk"
+            },
+            {
+              "time": "5:00 – 6:00 PM",
+              "title": "Workshop wrap-up",
+              "speaker": "",
+              "loc": "Gathering Space",
+              "type": "other"
+            }
+          ]
+        }
+      ],
+      "participants": [
+        {
+          "name": "Michael Elowitz",
+          "affiliation": "",
+          "url": "",
+          "role": "Welcome, Speaker",
+          "title": "Synthetic circuits for cell states",
+          "abstract": ""
+        },
+        {
+          "name": "Ru Gunawardane",
+          "affiliation": "Allen Institute",
+          "url": "",
+          "role": "Welcome",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Chris Frick",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker, Moderator",
+          "title": "CellScapes: towards scalable synthetic multicellularity",
+          "abstract": ""
+        },
+        {
+          "name": "Brock Roberts",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker, Moderator",
+          "title": "CellScapes: towards scalable synthetic multicellularity",
+          "abstract": ""
+        },
+        {
+          "name": "Leonardo Morsut",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Pulin Li",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Programming multicellular form by molecular and cellular reconstitution",
+          "abstract": ""
+        },
+        {
+          "name": "Ron Weiss",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Synthetic biology, programmable organoids, and neuromorphic computing",
+          "abstract": ""
+        },
+        {
+          "name": "George Chao",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Parallel Biological - Imitating Biological Processes and Implementing Programmability alongside Endogenous Processes",
+          "abstract": ""
+        },
+        {
+          "name": "Silvia Santos",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "The supporting cast: Building human extra-embryonic tissues with stem cells",
+          "abstract": ""
+        },
+        {
+          "name": "Miki Ebisuya",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Cross-Species Comparison and Engineering of Stem Cell Models for Multicellular Synthetic Biology",
+          "abstract": ""
+        },
+        {
+          "name": "Dhiraj Indana",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Synthetic circuits for tunable control of lumen size",
+          "abstract": ""
+        },
+        {
+          "name": "Wendell Lim",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "What are the fundamental building blocks for programming multi-cellular self-organization?",
+          "abstract": ""
+        },
+        {
+          "name": "Jen Davis",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Imaging Synthetic Biology Solutions for Mechanical Tuning of the Tissue Environment",
+          "abstract": ""
+        },
+        {
+          "name": "Keisuke Ishihara",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "How Do Tissues Acquire Form and Function? A Synthetic Approach",
+          "abstract": ""
+        },
+        {
+          "name": "Alex Dunn",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Progress in defining cellular routines that construct multicellular tissues",
+          "abstract": ""
+        },
+        {
+          "name": "Sud Pinglay",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Towards de novo genome design",
+          "abstract": ""
+        },
+        {
+          "name": "James Sharpe",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Computer modelling to understand, integrate scales, and get on the same page",
+          "abstract": ""
+        },
+        {
+          "name": "Silvia Barbiero",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Engineering Across Scales: Integrating Modeling and Multimodal Data",
+          "abstract": ""
+        },
+        {
+          "name": "Zev Gartner",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Building tissues to understand how tissues build themselves",
+          "abstract": ""
+        },
+        {
+          "name": "James Briscoe",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Programming Tissues: Rules Before Parts",
+          "abstract": ""
+        },
+        {
+          "name": "Jared Toettcher",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Light-guided development: optogenetics and biosensors to probe and control tissue-scale patterning",
+          "abstract": ""
+        },
+        {
+          "name": "Jesse Gray",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "The Biological Recorder Mouse: Lessons Learned, Especially With Respect to Silencing",
+          "abstract": ""
+        },
+        {
+          "name": "Nobu Hamazaki",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Modular embryonic development in vitro",
+          "abstract": ""
+        },
+        {
+          "name": "Satoshi Toda",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Programming multicellular patterns with synthetic cell-cell communication",
+          "abstract": ""
+        },
+        {
+          "name": "Alex Schier",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Global views of development",
+          "abstract": ""
+        },
+        {
+          "name": "Julie Theriot",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Using electric fields to shape cell and tissue behavior",
+          "abstract": ""
+        },
+        {
+          "name": "Caroline Hookway",
+          "affiliation": "",
+          "url": "",
+          "role": "Moderator",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Duncan Chadly",
+          "affiliation": "",
+          "url": "",
+          "role": "Moderator",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Pop Kiratiwongwan",
+          "affiliation": "",
+          "url": "",
+          "role": "Moderator",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Gokhan Dalgin",
+          "affiliation": "",
+          "url": "",
+          "role": "Moderator",
+          "title": "",
+          "abstract": ""
+        }
+      ],
+      "documents": [],
+      "lessons": []
     },
     {
       "id": "early-career-symposium",
       "name": "Stem Cell & Developmental Biology Early Career Symposium",
-      "start": null, "end": null, "location": "TBD", "color": "#c2562f",
-      "summary": "TBD", "stats": { "attendees": null, "speakers": null },
-      "agenda": [], "participants": [], "documents": [], "lessons": []
+      "start": "2026-09-23",
+      "end": "2026-09-25",
+      "location": "Allen Institute, Seattle",
+      "color": "#c2562f",
+      "summary": "Three-day symposium for early-career researchers in stem cell and developmental biology. Four scientific sessions (Data Analysis Across Scales; Model Systems and the Organism; States, Fates, and Traits; Spatial Awareness), three poster sessions, industry and career workshops (social media, BioLamina, STEMCELL Technologies, funding), a live podcast recording, a strategic working session and the Science in Seattle networking event. Affiliations were not listed on the agenda.",
+      "stats": {
+        "attendees": null,
+        "speakers": 24
+      },
+      "agenda": [
+        {
+          "day": "Wednesday, September 23",
+          "items": [
+            {
+              "time": "8:30 – 9:00 AM",
+              "title": "Registration & arrival coffee",
+              "speaker": "",
+              "loc": "Lobby & Atrium",
+              "type": "meal"
+            },
+            {
+              "type": "session",
+              "title": "Workshops",
+              "speaker": "Auditorium"
+            },
+            {
+              "time": "9:00 – 10:00 AM",
+              "title": "Social Media – Findable, Not Famous: Low-Effort Social Media for Busy Researchers",
+              "speaker": "",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "time": "10:00 – 11:00 AM",
+              "title": "BioLamina – Beyond the Coating: Decoding the Right Laminin for Cell Fate",
+              "speaker": "",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "time": "11:00 AM – 12:00 PM",
+              "title": "STEMCELL Technologies – Optimized 2D Culture Workflows Support Long-Term Genetic Stability in hPSCs",
+              "speaker": "",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "time": "12:00 – 1:15 PM",
+              "title": "Lunch",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "meal"
+            },
+            {
+              "type": "session",
+              "title": "Session I · Data Analysis Across Scales",
+              "speaker": "Auditorium"
+            },
+            {
+              "time": "1:15 – 1:30 PM",
+              "title": "Opening remarks",
+              "speaker": "Ru Gunawardane",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "time": "1:30 – 2:00 PM",
+              "title": "Foundational AI Models for Network Biology",
+              "speaker": "Christina Theodoris",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "2:00 – 2:30 PM",
+              "title": "How Do Novel Morphogenetic Processes Evolve?",
+              "speaker": "Bruno Vellutini",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "2:30 – 2:50 PM",
+              "title": "Coffee break and discussion",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "break"
+            },
+            {
+              "time": "2:50 – 3:00 PM",
+              "title": "Mechanical Regulation of the Segmentation Clock",
+              "speaker": "Feyza Nur Arslan",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "3:00 – 3:10 PM",
+              "title": "Active Osmo-Mechanical Model Predicts 3D Tissue Morphodynamics in hiPSC Lumenoids",
+              "speaker": "Saurabh Mogre",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "3:10 – 3:40 PM",
+              "title": "Cells in Capsules: Making Stem Cell Models Simple, Scalable, and Programmable",
+              "speaker": "Sadao Ota",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "3:40 – 4:10 PM",
+              "title": "Cdc42 Waves Impact Spindle Positioning in a Vertebrate Model",
+              "speaker": "Leslie Sepaniac",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "4:10 – 6:30 PM",
+              "title": "Poster Sessions A & B",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "poster"
+            },
+            {
+              "time": "4:10 – 6:30 PM",
+              "title": "Headshots",
+              "speaker": "",
+              "loc": "Auditorium",
+              "type": "other"
+            }
+          ]
+        },
+        {
+          "day": "Thursday, September 24",
+          "items": [
+            {
+              "time": "8:30 – 9:00 AM",
+              "title": "Registration and light breakfast",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "meal"
+            },
+            {
+              "type": "session",
+              "title": "Session II · Model Systems and the Organism",
+              "speaker": "Auditorium"
+            },
+            {
+              "time": "9:00 – 9:10 AM",
+              "title": "Opening remarks",
+              "speaker": "Ida Chow",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "time": "9:10 – 9:40 AM",
+              "title": "Reconstituting Mouse Embryogenesis Ex Utero Reveals Maternally Independent Metabolic Programs",
+              "speaker": "Alejandro Aguilera Castrejon",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "9:40 – 10:10 AM",
+              "title": "Aneuploidy and Its Impact on Human Development",
+              "speaker": "Marta Shahbazi",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "10:10 – 10:30 AM",
+              "title": "Coffee break",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "break"
+            },
+            {
+              "time": "10:30 – 10:40 AM",
+              "title": "In Vivo Cell Lineage Tracing Reveals Early Segregation of Trunk Neural Crest",
+              "speaker": "Ashley Libby",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "10:40 – 10:50 AM",
+              "title": "A Stage-Resolved Roadmap of Peri-Implantation Development Reveals Dual Origins of the Placental Progenitor",
+              "speaker": "Dong-Yuan Chen",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "10:50 – 11:00 AM",
+              "title": "Geometry-Guided Supracellular Self-Organization Shapes Human Trachea-Esophageal Organ Identity",
+              "speaker": "Edwin Rosado-Olivieri",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:00 – 11:30 AM",
+              "title": "Epigenetic Codes Regulates Limb Regeneration Processes in Axolotl",
+              "speaker": "Akane Kawaguchi",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:30 AM – 12:00 PM",
+              "title": "Modeling Human Neural Development and Disease Using Organoids",
+              "speaker": "Yangfei Xiang",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "12:00 – 1:15 PM",
+              "title": "Lunch",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "meal"
+            },
+            {
+              "type": "session",
+              "title": "Session III · States, Fates, and Traits",
+              "speaker": "Auditorium"
+            },
+            {
+              "time": "1:15 – 1:45 PM",
+              "title": "Building a Platform to Induce and Accurately Measure Proliferation in Mature Human Cardiomyocytes as a Model for Cardiac Regeneration",
+              "speaker": "Ariel Waisman",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "1:45 – 2:15 PM",
+              "title": "Beyond the Transcriptome: Microtubule Reprogramming Drives Neural Crest EMT",
+              "speaker": "Crystal Rogers",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "2:15 – 2:35 PM",
+              "title": "Coffee break",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "break"
+            },
+            {
+              "time": "2:35 – 3:05 PM",
+              "title": "Stem Cell Competition: The Good, the Bad and the Ugly",
+              "speaker": "Nika Shakiba",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "3:05 – 3:35 PM",
+              "title": "Progress Toward Human In Vitro Gametogenesis",
+              "speaker": "Bianka Seres",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "3:35 – 4:45 PM",
+              "title": "Poster Session C",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "poster"
+            },
+            {
+              "time": "4:45 – 6:30 PM",
+              "title": "Stem Cell Podcast Live",
+              "speaker": "",
+              "loc": "Auditorium",
+              "type": "other"
+            }
+          ]
+        },
+        {
+          "day": "Friday, September 25",
+          "items": [
+            {
+              "time": "8:30 – 9:00 AM",
+              "title": "Registration and light breakfast",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "meal"
+            },
+            {
+              "type": "session",
+              "title": "Workshop",
+              "speaker": "Auditorium"
+            },
+            {
+              "time": "9:00 – 10:00 AM",
+              "title": "Funding – The Early Career Researcher’s Guide to Navigating the Funding Landscape",
+              "speaker": "",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "time": "10:00 – 10:20 AM",
+              "title": "Coffee break",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "break"
+            },
+            {
+              "type": "session",
+              "title": "Session IV · Spatial Awareness",
+              "speaker": "Auditorium"
+            },
+            {
+              "time": "10:20 – 10:30 AM",
+              "title": "Opening remarks",
+              "speaker": "Keith Alm",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "time": "10:30 – 11:00 AM",
+              "title": "Modelling Development and Developmental Perturbations with Mouse Embryo-like Structures",
+              "speaker": "Gianluca Amadei",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:00 – 11:30 AM",
+              "title": "Eavesdropping on the Ischemic Heart: Spatial Transcriptomics Reveals Midkine-Mediated Angiogenesis from Human Cardiovascular Progenitor Grafts",
+              "speaker": "Lynn Yap",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:30 – 11:40 AM",
+              "title": "Paracrine and Endocrine Regulation of Ear Pressure Homeostasis by Spatially Restricted Failure",
+              "speaker": "Ian Swinburne",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:40 – 11:50 AM",
+              "title": "Establishing Semi-Permeable CAGEs for Combinatorial Mapping of Signal-Driven Cell Fate Decisions",
+              "speaker": "Ignas Mazelis",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "11:50 AM – 12:00 PM",
+              "title": "Emergence of Self-Assembled Niche Structures Modulates Hematopoietic Differentiation from Human iPSCs",
+              "speaker": "Seungmae Seo",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "12:00 – 1:15 PM",
+              "title": "Lunch",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "meal"
+            },
+            {
+              "time": "1:15 – 1:45 PM",
+              "title": "Signaling Centers of Appendage Regeneration: From Frogs to Mammals",
+              "speaker": "Can Aztekin",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "1:45 – 2:15 PM",
+              "title": "Learning How Cells Multi-Task and Collaborate to Build an Organ",
+              "speaker": "Claudia Vasquez",
+              "loc": "Auditorium",
+              "type": "talk"
+            },
+            {
+              "time": "2:15 – 2:35 PM",
+              "title": "Coffee break",
+              "speaker": "",
+              "loc": "Atrium",
+              "type": "break"
+            },
+            {
+              "time": "2:35 – 3:35 PM",
+              "title": "Strategic working session",
+              "speaker": "",
+              "loc": "Auditorium",
+              "type": "other"
+            },
+            {
+              "time": "3:35 – 4:00 PM",
+              "title": "Transition to networking session",
+              "speaker": "",
+              "loc": "Dexter Yard",
+              "type": "other"
+            },
+            {
+              "time": "4:00 – 6:30 PM",
+              "title": "Science in Seattle networking session",
+              "speaker": "",
+              "loc": "Dexter Yard",
+              "type": "meal"
+            }
+          ]
+        }
+      ],
+      "participants": [
+        {
+          "name": "Ru Gunawardane",
+          "affiliation": "Allen Institute",
+          "url": "",
+          "role": "Opening remarks (Session I)",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Ida Chow",
+          "affiliation": "",
+          "url": "",
+          "role": "Opening remarks (Session II)",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Keith Alm",
+          "affiliation": "",
+          "url": "",
+          "role": "Opening remarks (Session IV)",
+          "title": "",
+          "abstract": ""
+        },
+        {
+          "name": "Christina Theodoris",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Foundational AI Models for Network Biology",
+          "abstract": ""
+        },
+        {
+          "name": "Bruno Vellutini",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "How Do Novel Morphogenetic Processes Evolve?",
+          "abstract": ""
+        },
+        {
+          "name": "Feyza Nur Arslan",
+          "affiliation": "",
+          "url": "",
+          "role": "Short talk",
+          "title": "Mechanical Regulation of the Segmentation Clock",
+          "abstract": ""
+        },
+        {
+          "name": "Saurabh Mogre",
+          "affiliation": "",
+          "url": "",
+          "role": "Short talk",
+          "title": "Active Osmo-Mechanical Model Predicts 3D Tissue Morphodynamics in hiPSC Lumenoids",
+          "abstract": ""
+        },
+        {
+          "name": "Sadao Ota",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Cells in Capsules: Making Stem Cell Models Simple, Scalable, and Programmable",
+          "abstract": ""
+        },
+        {
+          "name": "Leslie Sepaniac",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Cdc42 Waves Impact Spindle Positioning in a Vertebrate Model",
+          "abstract": ""
+        },
+        {
+          "name": "Alejandro Aguilera Castrejon",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Reconstituting Mouse Embryogenesis Ex Utero Reveals Maternally Independent Metabolic Programs",
+          "abstract": ""
+        },
+        {
+          "name": "Marta Shahbazi",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Aneuploidy and Its Impact on Human Development",
+          "abstract": ""
+        },
+        {
+          "name": "Ashley Libby",
+          "affiliation": "",
+          "url": "",
+          "role": "Short talk",
+          "title": "In Vivo Cell Lineage Tracing Reveals Early Segregation of Trunk Neural Crest",
+          "abstract": ""
+        },
+        {
+          "name": "Dong-Yuan Chen",
+          "affiliation": "",
+          "url": "",
+          "role": "Short talk",
+          "title": "A Stage-Resolved Roadmap of Peri-Implantation Development Reveals Dual Origins of the Placental Progenitor",
+          "abstract": ""
+        },
+        {
+          "name": "Edwin Rosado-Olivieri",
+          "affiliation": "",
+          "url": "",
+          "role": "Short talk",
+          "title": "Geometry-Guided Supracellular Self-Organization Shapes Human Trachea-Esophageal Organ Identity",
+          "abstract": ""
+        },
+        {
+          "name": "Akane Kawaguchi",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Epigenetic Codes Regulates Limb Regeneration Processes in Axolotl",
+          "abstract": ""
+        },
+        {
+          "name": "Yangfei Xiang",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Modeling Human Neural Development and Disease Using Organoids",
+          "abstract": ""
+        },
+        {
+          "name": "Ariel Waisman",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Building a Platform to Induce and Accurately Measure Proliferation in Mature Human Cardiomyocytes as a Model for Cardiac Regeneration",
+          "abstract": ""
+        },
+        {
+          "name": "Crystal Rogers",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Beyond the Transcriptome: Microtubule Reprogramming Drives Neural Crest EMT",
+          "abstract": ""
+        },
+        {
+          "name": "Nika Shakiba",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Stem Cell Competition: The Good, the Bad and the Ugly",
+          "abstract": ""
+        },
+        {
+          "name": "Bianka Seres",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Progress Toward Human In Vitro Gametogenesis",
+          "abstract": ""
+        },
+        {
+          "name": "Gianluca Amadei",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Modelling Development and Developmental Perturbations with Mouse Embryo-like Structures",
+          "abstract": ""
+        },
+        {
+          "name": "Lynn Yap",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Eavesdropping on the Ischemic Heart: Spatial Transcriptomics Reveals Midkine-Mediated Angiogenesis from Human Cardiovascular Progenitor Grafts",
+          "abstract": ""
+        },
+        {
+          "name": "Ian Swinburne",
+          "affiliation": "",
+          "url": "",
+          "role": "Short talk",
+          "title": "Paracrine and Endocrine Regulation of Ear Pressure Homeostasis by Spatially Restricted Failure",
+          "abstract": ""
+        },
+        {
+          "name": "Ignas Mazelis",
+          "affiliation": "",
+          "url": "",
+          "role": "Short talk",
+          "title": "Establishing Semi-Permeable CAGEs for Combinatorial Mapping of Signal-Driven Cell Fate Decisions",
+          "abstract": ""
+        },
+        {
+          "name": "Seungmae Seo",
+          "affiliation": "",
+          "url": "",
+          "role": "Short talk",
+          "title": "Emergence of Self-Assembled Niche Structures Modulates Hematopoietic Differentiation from Human iPSCs",
+          "abstract": ""
+        },
+        {
+          "name": "Can Aztekin",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Signaling Centers of Appendage Regeneration: From Frogs to Mammals",
+          "abstract": ""
+        },
+        {
+          "name": "Claudia Vasquez",
+          "affiliation": "",
+          "url": "",
+          "role": "Speaker",
+          "title": "Learning How Cells Multi-Task and Collaborate to Build an Organ",
+          "abstract": ""
+        }
+      ],
+      "documents": [],
+      "lessons": []
     }
   ]
 }
